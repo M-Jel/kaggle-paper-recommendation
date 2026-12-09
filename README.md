@@ -17,7 +17,7 @@ Kaggle team: **G3 Team** (6 members, with the professor's permission; the rules 
 
 | Member | Student ID | Contribution |
 |---|---|---|
-| Ayoub Er Rabhi | 2660034 | |
+| Ayoub Er Rabhi | 2660034 | Pipeline (data loading, features, submission scripts) |
 | Khánh Võ Ngọc Bảo | 2551796 | |
 | Marc Olivier Karl Sauce | 2660013 | |
 | Mossab Jellouli | 2660030 | Experiments v5 and v6, final tests, report |
