@@ -21,7 +21,7 @@ Kaggle team: **G3 Team** (6 members, with the professor's permission; the rules 
 | Khánh Võ Ngọc Bảo | 2551796 | |
 | Marc Olivier Karl Sauce | 2660013 | |
 | Mossab Jellouli | 2660030 | Experiments v5 and v6, final tests, report |
-| My Trần Hà | 2352770 | |
+| Trần Hà My | 2352770 | Reproducibility (README, run_all scripts) |
 | Đạt Nguyễn Tiến | 2352240 | |
 
 ## Results history
