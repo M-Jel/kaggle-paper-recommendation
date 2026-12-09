@@ -1,0 +1,18 @@
+# données de la compétition (non redistribuables)
+train.csv
+test.csv
+test_clean.csv
+sample_submission.csv
+submission*.csv
+*.npy
+*.rtf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+/data/
+/submissions/
+
