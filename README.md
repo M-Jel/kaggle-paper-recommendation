@@ -22,7 +22,7 @@ Kaggle team: **G3 Team** (6 members, with the professor's permission; the rules 
 | Marc Olivier Karl Sauce | 2660013 | Experiments v1 and v2 (TF-IDF, MiniLM) |
 | Mossab Jellouli | 2660030 | Experiments v5 and v6, final tests, report |
 | Trần Hà My | 2352770 | Reproducibility (README, run_all scripts) |
-| Đạt Nguyễn Tiến | 2352240 | |
+| Đạt Nguyễn Tiến | 2352240 | Experiments v3 and v4 |
 
 ## Results history
 
