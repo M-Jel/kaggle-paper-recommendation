@@ -18,7 +18,7 @@ Kaggle team: **G3 Team** (6 members, with the professor's permission; the rules 
 | Member | Student ID | Contribution |
 |---|---|---|
 | Ayoub Er Rabhi | 2660034 | Pipeline (data loading, features, submission scripts) |
-| Khánh Võ Ngọc Bảo | 2551796 | |
+| Khánh Võ Ngọc Bảo | 2551796 | Fine-tuning of BGE and SPECTER on Colab |
 | Marc Olivier Karl Sauce | 2660013 | Experiments v1 and v2 (TF-IDF, MiniLM) |
 | Mossab Jellouli | 2660030 | Experiments v5 and v6, final tests, report |
 | Trần Hà My | 2352770 | Reproducibility (README, run_all scripts) |
