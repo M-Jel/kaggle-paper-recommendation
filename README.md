@@ -111,7 +111,7 @@ Expected values are logged in `docs/experiments.md` (entries of 2026-11-05).
 Expected: `check_submission` passes, `submissions/submission_v5.csv` is identical to the versioned file
 (`git status` shows no change), and `src.analyze_errors` prints v5 = 0.6521. Runtime: about 2 minutes (118 s, Windows, CPU only).
 
-Hedge submission v6 (selected next to v5): `py -3.12 -m src.submission.make_submission_v6` then
+Hedge submission v6 (not selected on Kaggle, only v5 is the final submission): `py -3.12 -m src.submission.make_submission_v6` then
 `py -3.12 -m src.submission.check_submission submission_v6.csv`. It needs the Qwen3-0.6B title embeddings
 `data/processed/embeddings/E_tr_qwen06.npy` / `E_te_qwen06.npy`, versioned because GPU fp16 encoding is not bit-exact
 (to recompute them: `src/features/embeddings_llm_colab.py` on Colab). Expected: `submissions/submission_v6.csv` unchanged.
